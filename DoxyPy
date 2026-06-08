@@ -1,0 +1,21 @@
+PROJECT_NAME        = "GESTIONE STRADA - PYTHON"
+PROJECT_BRIEF       = "gestione strada del plastico parte di python."
+PROJECT_NUMBER      = 1.0
+OUTPUT_DIRECTORY    = ./docs
+CREATE_SUBDIRS      = NO
+INPUT               = .
+RECURSIVE           = YES
+FILE                = *.py 
+EXCLUDE_PATTERNS    = YES
+EXTRACT_ALL         = YES
+GENERATE_HTML       = YES
+GENERATE_LATEX      = NO
+EXTENSION_MAPPING   = py=Python
+MARKDOWN_SUPPORT    = YES
+GENERATE_TREEVIEW   = YES
+SOURCE_BROWSER      = YES
+INLINE_SOURCES      = YES
+WARNINGS            = YES
+WARN_IF_DOCUMENTED  = YES
+WARN_LOGLIFE        = doxy_warning.log
+OPTIMIZE_FOR_PYTHON = YES 

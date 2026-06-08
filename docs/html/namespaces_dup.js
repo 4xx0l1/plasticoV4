@@ -1,0 +1,37 @@
+var namespaces_dup =
+[
+    [ "plastico", "namespaceplastico.html", [
+      [ "action_lampioni", "namespaceplastico.html#afa38857590b426201e52be2c7464b997", null ],
+      [ "action_semafori", "namespaceplastico.html#a163ee13863d2a04897c060aaf779731f", null ],
+      [ "comunica_arduino", "namespaceplastico.html#ae958ba0c17026f595203d1a2ca887a46", null ],
+      [ "comunica_lampione", "namespaceplastico.html#ad26863b6ce248280545605a1377c8368", null ],
+      [ "comunica_semaforo", "namespaceplastico.html#accbb8d40eb20c8ce56a1e16d81d40154", null ],
+      [ "mostraLampioni", "namespaceplastico.html#a81d2608c0df511807762448a19930008", null ],
+      [ "mostraSemafori", "namespaceplastico.html#a4a6119c587eb2799c4703c05bbc125f4", null ],
+      [ "reset_gui_widgets", "namespaceplastico.html#a23bb6507c4f6be32e319d60a36a16ca6", null ],
+      [ "trasforma_codice_in_stringa", "namespaceplastico.html#add185c77bd54c95e071a08b6dd0fd038", null ],
+      [ "arduino", "namespaceplastico.html#a9de9b415d28d6d125382ad7ffa945c26", null ],
+      [ "buttonInvia", "namespaceplastico.html#a002b3b416836ae5bc5801f7da18c36e6", null ],
+      [ "buttonSeleziona", "namespaceplastico.html#a1ddf858532443be34c5003eed80f38be", null ],
+      [ "cmb_lampioni", "namespaceplastico.html#a868e004e108fa48d091165c0ef30d1a2", null ],
+      [ "cmbBox", "namespaceplastico.html#aa42428927eba788b09e66d35e370d843", null ],
+      [ "column", "namespaceplastico.html#abd7961ec3c58e787820878c4f3be209b", null ],
+      [ "command", "namespaceplastico.html#a1961a624d377d9ccd02793805b8e21a8", null ],
+      [ "foto_lam", "namespaceplastico.html#a68e87083fbea02dc71bee2c7d5ca1f35", null ],
+      [ "foto_sem", "namespaceplastico.html#ae7eb6b3fee15dd9c20d38346df330abf", null ],
+      [ "image", "namespaceplastico.html#aa7b13b5a97feec718495354bb8f28a80", null ],
+      [ "immagineLam", "namespaceplastico.html#a90f26e6b1b03b182ae1bd45be5c0352c", null ],
+      [ "immagineSem", "namespaceplastico.html#adb1a574e10d203cb3c45e8f0c5ae4f32", null ],
+      [ "label_lam", "namespaceplastico.html#afde5f4e7ae7f8870a0b2940bd887174d", null ],
+      [ "label_sem", "namespaceplastico.html#a161f7833af63bbf6305d072761659e23", null ],
+      [ "labelAzione", "namespaceplastico.html#a60804d3b530ec8bfb92981f0f9486b8b", null ],
+      [ "labelRiusltato", "namespaceplastico.html#a3ed1813b5e4a65af9ba1ffb3fe5f31f4", null ],
+      [ "labelTempo", "namespaceplastico.html#ad4f86dc0adf4a5007b84371f61fcb00c", null ],
+      [ "padx", "namespaceplastico.html#a0e2784b1e218154d291d42a8d9dac608", null ],
+      [ "pady", "namespaceplastico.html#a967c05f407efaba7adde03313cb360c6", null ],
+      [ "row", "namespaceplastico.html#aed66fd1f9b401bec603ebb1654df70f9", null ],
+      [ "text", "namespaceplastico.html#afdc5996edb0ea23958c5a485f600941b", null ],
+      [ "textBox", "namespaceplastico.html#a632cd9c602784a74a9021f9c8667cabb", null ],
+      [ "window", "namespaceplastico.html#a13511c3da5fc21db99e27f49c6e4108a", null ]
+    ] ]
+];
